@@ -1,0 +1,32 @@
+{
+  "components": {
+    "ui-base-table": {
+      "id": "ui-base-table",
+      "path": "./src/components/ui/table.stories.tsx",
+      "name": "Table",
+      "description": "Powerful table and datagrids built using TanStack Table.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Table",
+        "exportName": "Table",
+        "filePath": "src/components/ui/table.tsx",
+        "props": {},
+        "hiddenProps": [
+          {
+            "fileName": "node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes",
+              "TableHTMLAttributes",
+              "Attributes",
+              "RefAttributes"
+            ],
+            "count": 289
+          }
+        ]
+      },
+      "argTypes": {}
+    }
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "components": {
+    "ui-base-input": {
+      "id": "ui-base-input",
+      "name": "Input",
+      "path": "./src/components/ui/input.stories.tsx",
+      "import": "import { Button } from '@/components/ui/button';\nimport { Input } from '@/components/ui/input';\nimport { Label } from '@/components/ui/label';",
+      "stories": {
+        "ui-base-input--default": {
+          "id": "ui-base-input--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Input className=\"w-96\" type=\"email\" placeholder=\"Email\" disabled={false} />\n);",
+          "template": [
+            "const Default = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"w-96\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": " type=\"email\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Email\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "type",
+                "placeholder",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "The default form of the input field."
+        },
+        "ui-base-input--disabled": {
+          "id": "ui-base-input--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <Input className=\"w-96\" type=\"email\" placeholder=\"Email\" disabled />\n);",
+          "template": [
+            "const Disabled = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"w-96\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": " type=\"email\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Email\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "type",
+                "placeholder",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "Use the `disabled` prop to make the input non-interactive and appears faded,\nindicating that input is not currently accepted."
+        },
+        "ui-base-input--with-label": {
+          "id": "ui-base-input--with-label",
+          "name": "With Label",
+          "snippet": "const WithLabel = () => <div className=\"grid items-center gap-1.5\">\n  <Label htmlFor=\"email\">Email</Label>\n  <Input\n    className=\"w-96\"\n    type=\"email\"\n    placeholder=\"Email\"\n    disabled={false}\n    id=\"email\"\n  />\n</div>;",
+          "template": [
+            "const WithLabel = () => <div className=\"grid items-center gap-1.5\">\n  <Label htmlFor=\"email\">",
+            {
+              "kind": "text",
+              "arg": "placeholder",
+              "text": "Email"
+            },
+            "</Label>\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"w-96\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"email\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Email\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "className",
+                "type",
+                "placeholder",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    id=\"email\"\n  />\n</div>;"
+          ],
+          "description": "Use the `Label` component to includes a clear, descriptive label above or\nalongside the input area to guide users."
+        },
+        "ui-base-input--with-helper-text": {
+          "id": "ui-base-input--with-helper-text",
+          "name": "With Helper Text",
+          "snippet": "const WithHelperText = () => <div className=\"grid items-center gap-1.5\">\n  <Label htmlFor=\"email-2\">Email</Label>\n  <Input\n    className=\"w-96\"\n    type=\"email\"\n    placeholder=\"Email\"\n    disabled={false}\n    id=\"email-2\"\n  />\n  <p className=\"text-foreground/60 text-sm\">Enter your email address.</p>\n</div>;",
+          "template": [
+            "const WithHelperText = () => <div className=\"grid items-center gap-1.5\">\n  <Label htmlFor=\"email-2\">",
+            {
+              "kind": "text",
+              "arg": "placeholder",
+              "text": "Email"
+            },
+            "</Label>\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"w-96\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"email\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Email\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "id",
+                "className",
+                "type",
+                "placeholder",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    id=\"email-2\"\n  />\n  <p className=\"text-foreground/60 text-sm\">Enter your email address.</p>\n</div>;"
+          ],
+          "description": "Use a text element below the input field to provide additional instructions\nor information to users."
+        },
+        "ui-base-input--with-button": {
+          "id": "ui-base-input--with-button",
+          "name": "With Button",
+          "snippet": "const WithButton = () => <div className=\"flex items-center space-x-2\">\n  <Input className=\"w-96\" type=\"email\" placeholder=\"Email\" disabled={false} />\n  <Button type=\"submit\">Subscribe</Button>\n</div>;",
+          "template": [
+            "const WithButton = () => <div className=\"flex items-center space-x-2\">\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"w-96\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": " type=\"email\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Email\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "type",
+                "placeholder",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n  <Button type=\"submit\">Subscribe</Button>\n</div>;"
+          ],
+          "description": "Use the `Button` component to indicate that the input field can be submitted\nor used to trigger an action."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {
+    "ui-base-input": {
+      "ui-base-input--should-enter-text": {
+        "id": "ui-base-input--should-enter-text",
+        "name": "when user enters text, should see it in the input field",
+        "snippet": "const ShouldEnterText = () => (\n  <Input className=\"w-96\" type=\"email\" placeholder=\"Email\" disabled={false} />\n);",
+        "template": [
+          "const ShouldEnterText = () => (\n  <Input",
+          {
+            "kind": "attr",
+            "arg": "className",
+            "text": " className=\"w-96\"",
+            "space": " "
+          },
+          {
+            "kind": "attr",
+            "arg": "type",
+            "text": " type=\"email\"",
+            "space": " "
+          },
+          {
+            "kind": "attr",
+            "arg": "placeholder",
+            "text": " placeholder=\"Email\"",
+            "space": " "
+          },
+          {
+            "kind": "attr",
+            "arg": "disabled",
+            "text": " disabled={false}",
+            "space": " "
+          },
+          {
+            "kind": "attrs",
+            "spread": true,
+            "except": [
+              "className",
+              "type",
+              "placeholder",
+              "disabled"
+            ],
+            "separator": " ",
+            "text": "",
+            "space": " "
+          },
+          " />\n);"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "components": {
+    "ui-base-select": {
+      "id": "ui-base-select",
+      "name": "Select",
+      "path": "./src/components/ui/select.stories.tsx",
+      "import": "import {\n  Select,\n  SelectContent,\n  SelectGroup,\n  SelectItem,\n  SelectLabel,\n  SelectSeparator,\n  SelectTrigger,\n  SelectValue,\n} from '@/components/ui/select';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "ui-base-select--default": {
+          "id": "ui-base-select--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Select onValueChange={fn()}>\n  <SelectTrigger title=\"Select\" className=\"w-96\">\n    <SelectValue placeholder=\"Select a fruit\" />\n  </SelectTrigger>\n  <SelectContent>\n    <SelectGroup>\n      <SelectLabel>Fruits</SelectLabel>\n      <SelectItem value=\"apple\">Apple</SelectItem>\n      <SelectItem value=\"banana\">Banana</SelectItem>\n      <SelectItem value=\"blueberry\">Blueberry</SelectItem>\n      <SelectItem value=\"grapes\">Grapes</SelectItem>\n      <SelectItem value=\"pineapple\">Pineapple</SelectItem>\n    </SelectGroup>\n    <SelectSeparator />\n    <SelectGroup>\n      <SelectLabel>Vegetables</SelectLabel>\n      <SelectItem value=\"aubergine\">Aubergine</SelectItem>\n      <SelectItem value=\"broccoli\">Broccoli</SelectItem>\n      <SelectItem value=\"carrot\" disabled>\n        Carrot\n      </SelectItem>\n      <SelectItem value=\"courgette\">Courgette</SelectItem>\n      <SelectItem value=\"leek\">Leek</SelectItem>\n    </SelectGroup>\n    <SelectSeparator />\n    <SelectGroup>\n      <SelectLabel>Meat</SelectLabel>\n      <SelectItem value=\"beef\">Beef</SelectItem>\n      <SelectItem value=\"chicken\">Chicken</SelectItem>\n      <SelectItem value=\"lamb\">Lamb</SelectItem>\n      <SelectItem value=\"pork\">Pork</SelectItem>\n    </SelectGroup>\n  </SelectContent>\n</Select>;",
+          "template": [
+            "const Default = () => <Select",
+            {
+              "kind": "attr",
+              "arg": "onValueChange",
+              "text": " onValueChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onValueChange",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <SelectTrigger title=\"Select\" className=\"w-96\">\n    <SelectValue placeholder=\"Select a fruit\" />\n  </SelectTrigger>\n  <SelectContent>\n    <SelectGroup>\n      <SelectLabel>Fruits</SelectLabel>\n      <SelectItem value=\"apple\">Apple</SelectItem>\n      <SelectItem value=\"banana\">Banana</SelectItem>\n      <SelectItem value=\"blueberry\">Blueberry</SelectItem>\n      <SelectItem value=\"grapes\">Grapes</SelectItem>\n      <SelectItem value=\"pineapple\">Pineapple</SelectItem>\n    </SelectGroup>\n    <SelectSeparator />\n    <SelectGroup>\n      <SelectLabel>Vegetables</SelectLabel>\n      <SelectItem value=\"aubergine\">Aubergine</SelectItem>\n      <SelectItem value=\"broccoli\">Broccoli</SelectItem>\n      <SelectItem value=\"carrot\" disabled>\n        Carrot\n      </SelectItem>\n      <SelectItem value=\"courgette\">Courgette</SelectItem>\n      <SelectItem value=\"leek\">Leek</SelectItem>\n    </SelectGroup>\n    <SelectSeparator />\n    <SelectGroup>\n      <SelectLabel>Meat</SelectLabel>\n      <SelectItem value=\"beef\">Beef</SelectItem>\n      <SelectItem value=\"chicken\">Chicken</SelectItem>\n      <SelectItem value=\"lamb\">Lamb</SelectItem>\n      <SelectItem value=\"pork\">Pork</SelectItem>\n    </SelectGroup>\n  </SelectContent>\n</Select>;"
+          ],
+          "description": "The default form of the select."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {
+    "ui-base-select": {
+      "ui-base-select--should-select-option": {
+        "id": "ui-base-select--should-select-option",
+        "name": "when an option is selected, should be checked",
+        "snippet": "const ShouldSelectOption = () => <Select onValueChange={fn()}>\n  <SelectTrigger title=\"Select\" className=\"w-96\">\n    <SelectValue placeholder=\"Select a fruit\" />\n  </SelectTrigger>\n  <SelectContent>\n    <SelectGroup>\n      <SelectLabel>Fruits</SelectLabel>\n      <SelectItem value=\"apple\">Apple</SelectItem>\n      <SelectItem value=\"banana\">Banana</SelectItem>\n      <SelectItem value=\"blueberry\">Blueberry</SelectItem>\n      <SelectItem value=\"grapes\">Grapes</SelectItem>\n      <SelectItem value=\"pineapple\">Pineapple</SelectItem>\n    </SelectGroup>\n    <SelectSeparator />\n    <SelectGroup>\n      <SelectLabel>Vegetables</SelectLabel>\n      <SelectItem value=\"aubergine\">Aubergine</SelectItem>\n      <SelectItem value=\"broccoli\">Broccoli</SelectItem>\n      <SelectItem value=\"carrot\" disabled>\n        Carrot\n      </SelectItem>\n      <SelectItem value=\"courgette\">Courgette</SelectItem>\n      <SelectItem value=\"leek\">Leek</SelectItem>\n    </SelectGroup>\n    <SelectSeparator />\n    <SelectGroup>\n      <SelectLabel>Meat</SelectLabel>\n      <SelectItem value=\"beef\">Beef</SelectItem>\n      <SelectItem value=\"chicken\">Chicken</SelectItem>\n      <SelectItem value=\"lamb\">Lamb</SelectItem>\n      <SelectItem value=\"pork\">Pork</SelectItem>\n    </SelectGroup>\n  </SelectContent>\n</Select>;",
+        "template": [
+          "const ShouldSelectOption = () => <Select",
+          {
+            "kind": "attr",
+            "arg": "onValueChange",
+            "text": " onValueChange={fn()}",
+            "space": " "
+          },
+          {
+            "kind": "attrs",
+            "spread": true,
+            "except": [
+              "onValueChange",
+              "children"
+            ],
+            "separator": " ",
+            "text": "",
+            "space": " "
+          },
+          ">\n  <SelectTrigger title=\"Select\" className=\"w-96\">\n    <SelectValue placeholder=\"Select a fruit\" />\n  </SelectTrigger>\n  <SelectContent>\n    <SelectGroup>\n      <SelectLabel>Fruits</SelectLabel>\n      <SelectItem value=\"apple\">Apple</SelectItem>\n      <SelectItem value=\"banana\">Banana</SelectItem>\n      <SelectItem value=\"blueberry\">Blueberry</SelectItem>\n      <SelectItem value=\"grapes\">Grapes</SelectItem>\n      <SelectItem value=\"pineapple\">Pineapple</SelectItem>\n    </SelectGroup>\n    <SelectSeparator />\n    <SelectGroup>\n      <SelectLabel>Vegetables</SelectLabel>\n      <SelectItem value=\"aubergine\">Aubergine</SelectItem>\n      <SelectItem value=\"broccoli\">Broccoli</SelectItem>\n      <SelectItem value=\"carrot\" disabled>\n        Carrot\n      </SelectItem>\n      <SelectItem value=\"courgette\">Courgette</SelectItem>\n      <SelectItem value=\"leek\">Leek</SelectItem>\n    </SelectGroup>\n    <SelectSeparator />\n    <SelectGroup>\n      <SelectLabel>Meat</SelectLabel>\n      <SelectItem value=\"beef\">Beef</SelectItem>\n      <SelectItem value=\"chicken\">Chicken</SelectItem>\n      <SelectItem value=\"lamb\">Lamb</SelectItem>\n      <SelectItem value=\"pork\">Pork</SelectItem>\n    </SelectGroup>\n  </SelectContent>\n</Select>;"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "components": {
+    "ui-button": {
+      "id": "ui-button",
+      "name": "FigmaButton",
+      "path": "./src/components/ui/button.figma.stories.tsx",
+      "import": "import { Button } from '@/components/ui/button';\nimport { Mail } from 'lucide-react';",
+      "stories": {
+        "ui-button--playground": {
+          "id": "ui-button--playground",
+          "name": "Playground",
+          "snippet": "const Playground = (args) => figmaButton(args);",
+          "template": [
+            "const Playground = (args) => figmaButton(args);"
+          ],
+          "description": "Try any variant, size, content, icon and label."
+        },
+        "ui-button--states": {
+          "id": "ui-button--states",
+          "name": "States",
+          "snippet": "const States = (args) => {\n  const states: { name: string; props: ButtonStateProps }[] = [\n    { name: \"enabled\", props: {} },\n    { name: \"hover\", props: {} },\n    { name: \"focus\", props: {} },\n    { name: \"active\", props: {} },\n    { name: \"disabled\", props: { disabled: true } },\n    { name: \"invalid\", props: { \"aria-invalid\": true } },\n  ];\n  return (\n    <div className=\"flex flex-wrap items-end gap-8\">\n      {states.map(({ name, props }) => (\n        <div key={name} className=\"flex flex-col items-start gap-3\">\n          {figmaButton(\n            { ...args, disabled: false, invalid: false },\n            { ...props, \"data-figma-state\": name },\n          )}\n          <span className=\"font-mono text-xs text-muted-foreground\">{name}</span>\n        </div>\n      ))}\n    </div>\n  );\n};",
+          "template": [
+            "const States = (args) => {\n  const states: { name: string; props: ButtonStateProps }[] = [\n    { name: \"enabled\", props: {} },\n    { name: \"hover\", props: {} },\n    { name: \"focus\", props: {} },\n    { name: \"active\", props: {} },\n    { name: \"disabled\", props: { disabled: true } },\n    { name: \"invalid\", props: { \"aria-invalid\": true } },\n  ];\n  return (\n    <div className=\"flex flex-wrap items-end gap-8\">\n      {states.map(({ name, props }) => (\n        <div key={name} className=\"flex flex-col items-start gap-3\">\n          {figmaButton(\n            { ...args, disabled: false, invalid: false },\n            { ...props, \"data-figma-state\": name },\n          )}\n          <span className=\"font-mono text-xs text-muted-foreground\">{name}</span>\n        </div>\n      ))}\n    </div>\n  );\n};"
+          ],
+          "description": "Every supported state side by side, for the variant, size and content chosen\nin the controls. Hover, focus and active are forced with the pseudo-states\nadd-on. Loading is not shown: the component has no such state (see GAPS.md)."
+        },
+        "ui-button--matrix": {
+          "id": "ui-button--matrix",
+          "name": "Matrix",
+          "snippet": "const Matrix = () => (\n  <div className=\"overflow-x-auto\">\n    <div\n      className=\"grid w-max items-center gap-x-8 gap-y-6\"\n      style={{ gridTemplateColumns: `max-content repeat(${VARIANTS.length}, max-content)` }}\n    >\n      <span />\n      {VARIANTS.map((v) => (\n        <span key={v} className=\"font-mono text-xs text-muted-foreground\">\n          {v}\n        </span>\n      ))}\n      {SIZES.map((size) => {\n        const iconSize = size.startsWith(\"icon\");\n        return (\n          <div key={size} className=\"contents\">\n            <span className=\"font-mono text-xs text-muted-foreground\">{size}</span>\n            {VARIANTS.map((variant) => (\n              <div key={variant}>\n                {variant === \"link\" && iconSize ? null : iconSize ? (\n                  <Button variant={variant} size={size} aria-label=\"Button\">\n                    <Mail aria-hidden=\"true\" />\n                  </Button>\n                ) : (\n                  <Button variant={variant} size={size}>\n                    Button\n                  </Button>\n                )}\n              </div>\n            ))}\n          </div>\n        );\n      })}\n    </div>\n  </div>\n);",
+          "template": [
+            "const Matrix = () => (\n  <div className=\"overflow-x-auto\">\n    <div\n      className=\"grid w-max items-center gap-x-8 gap-y-6\"\n      style={{ gridTemplateColumns: `max-content repeat(${VARIANTS.length}, max-content)` }}\n    >\n      <span />\n      {VARIANTS.map((v) => (\n        <span key={v} className=\"font-mono text-xs text-muted-foreground\">\n          {v}\n        </span>\n      ))}\n      {SIZES.map((size) => {\n        const iconSize = size.startsWith(\"icon\");\n        return (\n          <div key={size} className=\"contents\">\n            <span className=\"font-mono text-xs text-muted-foreground\">{size}</span>\n            {VARIANTS.map((variant) => (\n              <div key={variant}>\n                {variant === \"link\" && iconSize ? null : iconSize ? (\n                  <Button variant={variant} size={size} aria-label=\"Button\">\n                    <Mail aria-hidden=\"true\" />\n                  </Button>\n                ) : (\n                  <Button variant={variant} size={size}>\n                    Button\n                  </Button>\n                )}\n              </div>\n            ))}\n          </div>\n        );\n      })}\n    </div>\n  </div>\n);"
+          ],
+          "description": "The full grid: variants across, sizes down, enabled state. The link variant\nhas no icon-size cells because Figma does not define them (see GAPS.md)."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

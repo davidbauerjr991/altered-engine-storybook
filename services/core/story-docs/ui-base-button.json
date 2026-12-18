@@ -1,0 +1,699 @@
+{
+  "components": {
+    "ui-base-button": {
+      "id": "ui-base-button",
+      "name": "Button",
+      "path": "./src/components/ui/button.stories.tsx",
+      "import": "import { Button } from '@/components/ui/button';\nimport { Loader2, Mail } from 'lucide-react';",
+      "stories": {
+        "ui-base-button--default": {
+          "id": "ui-base-button--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Button variant=\"default\" size=\"default\" disabled={false}>\n    Button\n  </Button>\n);",
+          "template": [
+            "const Default = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Button",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ],
+          "description": "The default form of the button, used for primary actions and commands."
+        },
+        "ui-base-button--loading": {
+          "id": "ui-base-button--loading",
+          "name": "Loading",
+          "snippet": "const Loading = () => <Button\n  variant=\"outline\"\n  size=\"default\"\n  disabled\n  aria-busy\n>\n  <Loader2 aria-hidden=\"true\" className=\"mr-2 h-4 w-4 animate-spin\" />\n  Saving…\n</Button>;",
+          "template": [
+            "const Loading = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"outline\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"default\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-busy",
+              "text": "\n  aria-busy",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "disabled",
+                "aria-busy",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <Loader2 aria-hidden=\"true\" className=\"mr-2 h-4 w-4 animate-spin\" />\n  Saving…\n</Button>;"
+          ],
+          "description": "Prevent repeat submissions and show progress while an action is pending."
+        },
+        "ui-base-button--icon": {
+          "id": "ui-base-button--icon",
+          "name": "Icon",
+          "snippet": "const Icon = () => (\n  <Button\n    variant=\"secondary\"\n    size=\"icon\"\n    disabled={false}\n    aria-label=\"Open inbox\"\n  >\n    <Mail aria-hidden=\"true\" />\n  </Button>\n);",
+          "template": [
+            "const Icon = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"secondary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"icon\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Open inbox\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "disabled",
+                "aria-label",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Mail aria-hidden=\"true\" />",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ],
+          "description": "When space is limited, give the icon-only button a name that describes the action."
+        },
+        "ui-base-button--outline": {
+          "id": "ui-base-button--outline",
+          "name": "Outline",
+          "snippet": "const Outline = () => (\n  <Button variant=\"outline\" size=\"default\" disabled={false}>\n    Button\n  </Button>\n);",
+          "template": [
+            "const Outline = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"outline\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Button",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ],
+          "description": "Use the `outline` button to reduce emphasis on secondary actions, such as\ncanceling or dismissing a dialog."
+        },
+        "ui-base-button--ghost": {
+          "id": "ui-base-button--ghost",
+          "name": "Ghost",
+          "snippet": "const Ghost = () => (\n  <Button variant=\"ghost\" size=\"default\" disabled={false}>\n    Button\n  </Button>\n);",
+          "template": [
+            "const Ghost = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"ghost\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Button",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ],
+          "description": "Use the `ghost` button is minimalistic and subtle, for less intrusive\nactions."
+        },
+        "ui-base-button--secondary": {
+          "id": "ui-base-button--secondary",
+          "name": "Secondary",
+          "snippet": "const Secondary = () => (\n  <Button variant=\"secondary\" size=\"default\" disabled={false}>\n    Button\n  </Button>\n);",
+          "template": [
+            "const Secondary = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"secondary\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Button",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ],
+          "description": "Use the `secondary` button to call for less emphasized actions, styled to\ncomplement the primary button while being less conspicuous."
+        },
+        "ui-base-button--destructive": {
+          "id": "ui-base-button--destructive",
+          "name": "Destructive",
+          "snippet": "const Destructive = () => (\n  <Button variant=\"destructive\" size=\"default\" disabled={false}>\n    Button\n  </Button>\n);",
+          "template": [
+            "const Destructive = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"destructive\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Button",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ],
+          "description": "Use the `destructive` button to indicate errors, alerts, or the need for\nimmediate attention."
+        },
+        "ui-base-button--link": {
+          "id": "ui-base-button--link",
+          "name": "Link",
+          "snippet": "const Link = () => (\n  <Button variant=\"link\" size=\"default\" disabled={false}>\n    Button\n  </Button>\n);",
+          "template": [
+            "const Link = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"link\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Button",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ],
+          "description": "Use the `link` button to reduce emphasis on tertiary actions, such as\nhyperlink or navigation, providing a text-only interactive element."
+        },
+        "ui-base-button--with-icon": {
+          "id": "ui-base-button--with-icon",
+          "name": "With Icon",
+          "snippet": "const WithIcon = () => <Button\n  variant=\"secondary\"\n  size=\"default\"\n  disabled={false}\n>\n  <Mail className=\"mr-2 h-4 w-4\" /> Login with Email Button\n</Button>;",
+          "template": [
+            "const WithIcon = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n  variant=\"secondary\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n  size=\"default\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "disabled",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n>\n  <Mail className=\"mr-2 h-4 w-4\" /> Login with Email Button\n</Button>;"
+          ],
+          "description": "Add an icon element to a button to enhance visual communication and\nproviding additional context for the action."
+        },
+        "ui-base-button--small": {
+          "id": "ui-base-button--small",
+          "name": "Small",
+          "snippet": "const Small = () => (\n  <Button variant=\"default\" size=\"sm\" disabled={false}>\n    Button\n  </Button>\n);",
+          "template": [
+            "const Small = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Button",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ],
+          "description": "Use the `sm` size for a smaller button, suitable for interfaces needing\ncompact elements without sacrificing usability."
+        },
+        "ui-base-button--large": {
+          "id": "ui-base-button--large",
+          "name": "Large",
+          "snippet": "const Large = () => (\n  <Button variant=\"default\" size=\"lg\" disabled={false}>\n    Button\n  </Button>\n);",
+          "template": [
+            "const Large = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Button",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ],
+          "description": "Use the `lg` size for a larger button, offering better visibility and\neasier interaction for users."
+        },
+        "ui-base-button--icon-small": {
+          "id": "ui-base-button--icon-small",
+          "name": "Icon Small",
+          "snippet": "const IconSmall = () => (\n  <Button\n    variant=\"secondary\"\n    size=\"icon-sm\"\n    disabled={false}\n    aria-label=\"Open inbox\"\n  >\n    <Mail aria-hidden=\"true\" />\n  </Button>\n);",
+          "template": [
+            "const IconSmall = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"secondary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"icon-sm\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Open inbox\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "disabled",
+                "aria-label",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Mail aria-hidden=\"true\" />",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ],
+          "description": "Use the `icon-sm` size for a smaller icon-only button."
+        },
+        "ui-base-button--icon-large": {
+          "id": "ui-base-button--icon-large",
+          "name": "Icon Large",
+          "snippet": "const IconLarge = () => (\n  <Button\n    variant=\"secondary\"\n    size=\"icon-lg\"\n    disabled={false}\n    aria-label=\"Open inbox\"\n  >\n    <Mail aria-hidden=\"true\" />\n  </Button>\n);",
+          "template": [
+            "const IconLarge = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"secondary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"icon-lg\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Open inbox\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "disabled",
+                "aria-label",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Mail aria-hidden=\"true\" />",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ],
+          "description": "Use the `icon-lg` size for a larger icon-only button."
+        },
+        "ui-base-button--disabled": {
+          "id": "ui-base-button--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <Button variant=\"default\" size=\"default\" disabled>\n    Button\n  </Button>\n);",
+          "template": [
+            "const Disabled = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Button",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ],
+          "description": "Add the `disabled` prop to prevent interactions with the button."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

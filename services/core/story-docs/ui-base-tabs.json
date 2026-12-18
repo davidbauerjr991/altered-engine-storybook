@@ -1,0 +1,83 @@
+{
+  "components": {
+    "ui-base-tabs": {
+      "id": "ui-base-tabs",
+      "name": "Tabs",
+      "path": "./src/components/ui/tabs.stories.tsx",
+      "import": "import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';",
+      "stories": {
+        "ui-base-tabs--default": {
+          "id": "ui-base-tabs--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Tabs defaultValue=\"account\" className=\"w-96\">\n  <TabsList className=\"grid grid-cols-2\">\n    <TabsTrigger value=\"account\">Account</TabsTrigger>\n    <TabsTrigger value=\"password\">Password</TabsTrigger>\n  </TabsList>\n  <TabsContent value=\"account\">\n    Make changes to your account here.\n  </TabsContent>\n  <TabsContent value=\"password\">Change your password here.</TabsContent>\n</Tabs>;",
+          "template": [
+            "const Default = () => <Tabs",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"account\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"w-96\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultValue",
+                "className",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <TabsList className=\"grid grid-cols-2\">\n    <TabsTrigger value=\"account\">Account</TabsTrigger>\n    <TabsTrigger value=\"password\">Password</TabsTrigger>\n  </TabsList>\n  <TabsContent value=\"account\">\n    Make changes to your account here.\n  </TabsContent>\n  <TabsContent value=\"password\">Change your password here.</TabsContent>\n</Tabs>;"
+          ],
+          "description": "The default form of the tabs."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {
+    "ui-base-tabs": {
+      "ui-base-tabs--should-change-tabs": {
+        "id": "ui-base-tabs--should-change-tabs",
+        "name": "should change the content when clicking a tab",
+        "snippet": "const ShouldChangeTabs = () => <Tabs defaultValue=\"account\" className=\"w-96\">\n  <TabsList className=\"grid grid-cols-2\">\n    <TabsTrigger value=\"account\">Account</TabsTrigger>\n    <TabsTrigger value=\"password\">Password</TabsTrigger>\n  </TabsList>\n  <TabsContent value=\"account\">\n    Make changes to your account here.\n  </TabsContent>\n  <TabsContent value=\"password\">Change your password here.</TabsContent>\n</Tabs>;",
+        "template": [
+          "const ShouldChangeTabs = () => <Tabs",
+          {
+            "kind": "attr",
+            "arg": "defaultValue",
+            "text": " defaultValue=\"account\"",
+            "space": " "
+          },
+          {
+            "kind": "attr",
+            "arg": "className",
+            "text": " className=\"w-96\"",
+            "space": " "
+          },
+          {
+            "kind": "attrs",
+            "spread": true,
+            "except": [
+              "defaultValue",
+              "className",
+              "children"
+            ],
+            "separator": " ",
+            "text": "",
+            "space": " "
+          },
+          ">\n  <TabsList className=\"grid grid-cols-2\">\n    <TabsTrigger value=\"account\">Account</TabsTrigger>\n    <TabsTrigger value=\"password\">Password</TabsTrigger>\n  </TabsList>\n  <TabsContent value=\"account\">\n    Make changes to your account here.\n  </TabsContent>\n  <TabsContent value=\"password\">Change your password here.</TabsContent>\n</Tabs>;"
+        ]
+      }
+    }
+  }
+}

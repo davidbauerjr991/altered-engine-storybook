@@ -1,0 +1,145 @@
+{
+  "components": {
+    "ui-base-badge": {
+      "id": "ui-base-badge",
+      "name": "Badge",
+      "path": "./src/components/ui/badge.stories.tsx",
+      "import": "import { Badge } from '@/components/ui/badge';",
+      "stories": {
+        "ui-base-badge--default": {
+          "id": "ui-base-badge--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Badge variant=\"default\">Badge</Badge>;",
+          "template": [
+            "const Default = () => <Badge",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"default\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Badge"
+            },
+            "</Badge>;"
+          ],
+          "description": "The default form of the badge."
+        },
+        "ui-base-badge--secondary": {
+          "id": "ui-base-badge--secondary",
+          "name": "Secondary",
+          "snippet": "const Secondary = () => <Badge variant=\"secondary\">Badge</Badge>;",
+          "template": [
+            "const Secondary = () => <Badge",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"secondary\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Badge"
+            },
+            "</Badge>;"
+          ],
+          "description": "Use the `secondary` badge to call for less urgent information, blending\ninto the interface while still signaling minor updates or statuses."
+        },
+        "ui-base-badge--destructive": {
+          "id": "ui-base-badge--destructive",
+          "name": "Destructive",
+          "snippet": "const Destructive = () => <Badge variant=\"destructive\">Badge</Badge>;",
+          "template": [
+            "const Destructive = () => <Badge",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"destructive\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Badge"
+            },
+            "</Badge>;"
+          ],
+          "description": "Use the `destructive` badge to  indicate errors, alerts, or the need for\nimmediate attention."
+        },
+        "ui-base-badge--outline": {
+          "id": "ui-base-badge--outline",
+          "name": "Outline",
+          "snippet": "const Outline = () => <Badge variant=\"outline\">Badge</Badge>;",
+          "template": [
+            "const Outline = () => <Badge",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"outline\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Badge"
+            },
+            "</Badge>;"
+          ],
+          "description": "Use the `outline` badge for overlaying without obscuring interface details,\nemphasizing clarity and subtlety.."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

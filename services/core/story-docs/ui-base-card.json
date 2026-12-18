@@ -1,0 +1,121 @@
+{
+  "components": {
+    "ui-base-card": {
+      "id": "ui-base-card",
+      "name": "Card",
+      "path": "./src/components/ui/card.stories.tsx",
+      "import": "import { BellRing } from 'lucide-react';\nimport { Button } from '@/components/ui/button';\nimport {\n  Card,\n  CardAction,\n  CardContent,\n  CardDescription,\n  CardFooter,\n  CardHeader,\n  CardTitle,\n} from '@/components/ui/card';",
+      "stories": {
+        "ui-base-card--default": {
+          "id": "ui-base-card--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Card className=\"w-96\">\n  <CardHeader>\n    <CardTitle>Notifications</CardTitle>\n    <CardDescription>You have 3 unread messages.</CardDescription>\n  </CardHeader>\n  <CardContent className=\"grid gap-4\">\n    {notifications.map((notification, index) => (\n      <div key={index} className=\"flex items-center gap-4\">\n        <BellRing className=\"size-6\" />\n        <div>\n          <p>{notification.title}</p>\n          <p className=\"text-foreground/60\">{notification.description}</p>\n        </div>\n      </div>\n    ))}\n  </CardContent>\n  <CardFooter>\n    <Button variant=\"link\">Close</Button>\n  </CardFooter>\n</Card>;",
+          "template": [
+            "const Default = () => <Card",
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"w-96\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <CardHeader>\n    <CardTitle>Notifications</CardTitle>\n    <CardDescription>You have 3 unread messages.</CardDescription>\n  </CardHeader>\n  <CardContent className=\"grid gap-4\">\n    {notifications.map((notification, index) => (\n      <div key={index} className=\"flex items-center gap-4\">\n        <BellRing className=\"size-6\" />\n        <div>\n          <p>{notification.title}</p>\n          <p className=\"text-foreground/60\">{notification.description}</p>\n        </div>\n      </div>\n    ))}\n  </CardContent>\n  <CardFooter>\n    <Button variant=\"link\">Close</Button>\n  </CardFooter>\n</Card>;"
+          ],
+          "description": "The default form of the card."
+        },
+        "ui-base-card--with-card-action": {
+          "id": "ui-base-card--with-card-action",
+          "name": "With Card Action",
+          "snippet": "const WithCardAction = () => <Card className=\"w-96\">\n  <CardHeader>\n    <CardTitle>Team Settings</CardTitle>\n    <CardDescription>Manage your team preferences</CardDescription>\n    <CardAction>\n      <Button size=\"sm\" variant=\"outline\">\n        Edit\n      </Button>\n    </CardAction>\n  </CardHeader>\n  <CardContent>\n    <p>Configure team members, permissions, and notifications.</p>\n  </CardContent>\n  <CardFooter>\n    <Button variant=\"ghost\">Cancel</Button>\n    <Button className=\"ml-auto\">Save Changes</Button>\n  </CardFooter>\n</Card>;",
+          "template": [
+            "const WithCardAction = () => <Card",
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"w-96\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <CardHeader>\n    <CardTitle>Team Settings</CardTitle>\n    <CardDescription>Manage your team preferences</CardDescription>\n    <CardAction>\n      <Button size=\"sm\" variant=\"outline\">\n        Edit\n      </Button>\n    </CardAction>\n  </CardHeader>\n  <CardContent>\n    <p>Configure team members, permissions, and notifications.</p>\n  </CardContent>\n  <CardFooter>\n    <Button variant=\"ghost\">Cancel</Button>\n    <Button className=\"ml-auto\">Save Changes</Button>\n  </CardFooter>\n</Card>;"
+          ],
+          "description": "Use the `CardAction` component to add interactive elements in the header."
+        },
+        "ui-base-card--minimal-card": {
+          "id": "ui-base-card--minimal-card",
+          "name": "Minimal Card",
+          "snippet": "const MinimalCard = () => <Card className=\"w-96\">\n  <CardContent>\n    <p className=\"text-sm\">\n      This is a minimal card with only content. Perfect for displaying\n      simple information without the need for a header or footer.\n    </p>\n  </CardContent>\n</Card>;",
+          "template": [
+            "const MinimalCard = () => <Card",
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"w-96\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <CardContent>\n    <p className=\"text-sm\">\n      This is a minimal card with only content. Perfect for displaying\n      simple information without the need for a header or footer.\n    </p>\n  </CardContent>\n</Card>;"
+          ],
+          "description": "A minimal card with only content, no header or footer."
+        },
+        "ui-base-card--header-only": {
+          "id": "ui-base-card--header-only",
+          "name": "Header Only",
+          "snippet": "const HeaderOnly = () => <Card className=\"w-96\">\n  <CardHeader>\n    <CardTitle>Quick Stats</CardTitle>\n    <CardDescription>\n      Your account summary at a glance. Click for details.\n    </CardDescription>\n  </CardHeader>\n</Card>;",
+          "template": [
+            "const HeaderOnly = () => <Card",
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"w-96\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <CardHeader>\n    <CardTitle>Quick Stats</CardTitle>\n    <CardDescription>\n      Your account summary at a glance. Click for details.\n    </CardDescription>\n  </CardHeader>\n</Card>;"
+          ],
+          "description": "A card with only a header section, no content or footer."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
