@@ -2,9 +2,9 @@
   "components": {
     "primitives-button": {
       "id": "primitives-button",
-      "name": "ButtonPlayground",
+      "name": "Button as unknown as ButtonPlayground",
       "path": "./src/components/ui/button.generated.stories.tsx",
-      "import": "import { Button } from '@/components/ui/button';\nimport { Description, Markdown, Primary, Stories, Title } from '@storybook/addon-docs/blocks';",
+      "import": "import { ArgTypes, Description, Markdown, Primary, Stories, Title } from '@storybook/addon-docs/blocks';\nimport { Button } from '@/components/ui/button';",
       "stories": {
         "primitives-button--playground": {
           "id": "primitives-button--playground",

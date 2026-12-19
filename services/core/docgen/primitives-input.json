@@ -1,0 +1,32 @@
+{
+  "components": {
+    "primitives-input": {
+      "id": "primitives-input",
+      "path": "./src/components/ui/input.generated.stories.tsx",
+      "name": "Input as unknown as InputPlayground",
+      "description": "A single-line field where people type text or a password, or choose a file.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Input",
+        "exportName": "Input",
+        "filePath": "src/components/ui/input.tsx",
+        "props": {},
+        "hiddenProps": [
+          {
+            "fileName": "node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes",
+              "InputHTMLAttributes",
+              "Attributes",
+              "RefAttributes"
+            ],
+            "count": 311
+          }
+        ]
+      },
+      "argTypes": {}
+    }
+  }
+}

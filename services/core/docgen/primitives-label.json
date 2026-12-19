@@ -1,0 +1,32 @@
+{
+  "components": {
+    "primitives-label": {
+      "id": "primitives-label",
+      "path": "./src/components/ui/label.generated.stories.tsx",
+      "name": "Label as unknown as LabelPlayground",
+      "description": "Names a form control. Clicking it focuses or toggles that control.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Label",
+        "exportName": "Label",
+        "filePath": "src/components/ui/label.tsx",
+        "props": {},
+        "hiddenProps": [
+          {
+            "fileName": "node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes",
+              "LabelHTMLAttributes",
+              "Attributes",
+              "RefAttributes"
+            ],
+            "count": 282
+          }
+        ]
+      },
+      "argTypes": {}
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "components": {
+    "composites-field": {
+      "id": "composites-field",
+      "name": "Field as unknown as FieldPlayground",
+      "path": "./src/components/ui/field.generated.stories.tsx",
+      "import": "import { ArgTypes, Description, Markdown, Primary, Stories, Title } from '@storybook/addon-docs/blocks';\nimport { Field } from '@/components/ui/field';",
+      "stories": {
+        "composites-field--playground": {
+          "id": "composites-field--playground",
+          "name": "Playground",
+          "snippet": "const Playground = (args) => renderReal(args);",
+          "template": [
+            "const Playground = (args) => renderReal(args);"
+          ],
+          "description": "The contract's playground controls. The Code tab shows the real props."
+        },
+        "composites-field--states": {
+          "id": "composites-field--states",
+          "name": "States",
+          "snippet": "const States = (args) => (\n  <div className=\"overflow-x-clip p-1\">\n    <div className=\"flex flex-wrap gap-x-8 gap-y-6\">\n      {STATES.map((state) => (\n        <div key={state.name} className=\"flex max-w-full min-w-36 flex-col items-start gap-3\">\n          {state.inCode ? (\n            renderReal(\n              { ...args, disabled: false, invalid: false },\n              [state.name],\n              { \"data-story-state\": state.name },\n            )\n          ) : (\n            // Empty, but as tall as the other cells so the labels line up.\n            <div className=\"invisible\" aria-hidden=\"true\" inert>\n              {renderReal({ ...args, disabled: false, invalid: false })}\n            </div>\n          )}\n          {/* No width of its own, so a long code expression wraps and never widens the cell. */}\n          <div className=\"flex w-0 min-w-full flex-col gap-1 wrap-anywhere text-muted-foreground\">\n            <span className=\"text-base font-medium text-foreground\">{state.label}</span>\n            <span className=\"font-mono text-xs\">{state.code ?? \"—\"}</span>\n            {state.note && <span className=\"text-xs\">{state.note}</span>}\n          </div>\n        </div>\n      ))}\n    </div>\n  </div>\n);",
+          "template": [
+            "const States = (args) => (\n  <div className=\"overflow-x-clip p-1\">\n    <div className=\"flex flex-wrap gap-x-8 gap-y-6\">\n      {STATES.map((state) => (\n        <div key={state.name} className=\"flex max-w-full min-w-36 flex-col items-start gap-3\">\n          {state.inCode ? (\n            renderReal(\n              { ...args, disabled: false, invalid: false },\n              [state.name],\n              { \"data-story-state\": state.name },\n            )\n          ) : (\n            // Empty, but as tall as the other cells so the labels line up.\n            <div className=\"invisible\" aria-hidden=\"true\" inert>\n              {renderReal({ ...args, disabled: false, invalid: false })}\n            </div>\n          )}\n          {/* No width of its own, so a long code expression wraps and never widens the cell. */}\n          <div className=\"flex w-0 min-w-full flex-col gap-1 wrap-anywhere text-muted-foreground\">\n            <span className=\"text-base font-medium text-foreground\">{state.label}</span>\n            <span className=\"font-mono text-xs\">{state.code ?? \"—\"}</span>\n            {state.note && <span className=\"text-xs\">{state.note}</span>}\n          </div>\n        </div>\n      ))}\n    </div>\n  </div>\n);"
+          ],
+          "description": "Every state that exists in Figma or in code: first Figma's, in Figma's order, then the ones only code has."
+        },
+        "composites-field--matrix": {
+          "id": "composites-field--matrix",
+          "name": "Matrix",
+          "snippet": "const Matrix = () => <MatrixLayout />;",
+          "template": [
+            "const Matrix = () => <MatrixLayout />;"
+          ],
+          "description": "Controls across, orientations down."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

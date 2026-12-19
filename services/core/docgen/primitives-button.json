@@ -3,7 +3,7 @@
     "primitives-button": {
       "id": "primitives-button",
       "path": "./src/components/ui/button.generated.stories.tsx",
-      "name": "ButtonPlayground",
+      "name": "Button as unknown as ButtonPlayground",
       "description": "Triggers an action, such as submitting a form or opening a dialog.",
       "jsDocTags": {},
       "reactComponentMeta": {

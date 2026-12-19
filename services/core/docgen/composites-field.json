@@ -1,0 +1,61 @@
+{
+  "components": {
+    "composites-field": {
+      "id": "composites-field",
+      "path": "./src/components/ui/field.generated.stories.tsx",
+      "name": "Field as unknown as FieldPlayground",
+      "description": "Arranges a label, one control and optional helper or error text.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Field",
+        "exportName": "Field",
+        "filePath": "src/components/ui/field.tsx",
+        "props": {
+          "orientation": {
+            "name": "orientation",
+            "required": false,
+            "type": {
+              "name": "\"horizontal\" | \"vertical\" | \"responsive\" | null | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"vertical\""
+            }
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes",
+              "Attributes",
+              "RefAttributes"
+            ],
+            "count": 280
+          }
+        ]
+      },
+      "argTypes": {
+        "orientation": {
+          "name": "orientation",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"horizontal\" | \"vertical\" | \"responsive\" | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"horizontal\" | \"vertical\" | \"responsive\" | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "\"vertical\""
+            }
+          }
+        }
+      }
+    }
+  }
+}
